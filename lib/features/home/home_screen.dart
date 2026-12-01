@@ -47,7 +47,7 @@ class _HomeScreenState extends ConsumerState<HomeScreen> {
   }
 
   Future<void> _promptUnlock() async {
-    final ok = await LockService.authenticate('Unlock Vyavhar Register');
+    final ok = await LockService.authenticate('Unlock Shagun');
     if (mounted && ok) {
       setState(() => _unlocked = true);
     }

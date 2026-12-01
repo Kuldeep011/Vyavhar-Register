@@ -29,7 +29,7 @@ class BackupService {
     final bytes = await dbFile.readAsBytes();
     final stamp = DateTime.now().toIso8601String().split('T').first;
     final outputPath = await FilePicker.platform.saveFile(
-      dialogTitle: 'Save Vyavhar Register Backup',
+      dialogTitle: 'Save Shagun Backup',
       fileName: 'vyavhar_backup_$stamp.db',
       bytes: bytes,
     );

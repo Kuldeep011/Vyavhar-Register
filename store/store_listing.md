@@ -1,11 +1,11 @@
-# Google Play Store Listing — Vyavhar Register (व्यवहार रजिस्टर)
+# Google Play Store Listing — Shagun (शगुन)
 
 ## Primary Language: Hindi (hi-IN)
-- **App Name (30 chars max):** व्यवहार रजिस्टर - शगुन खाता
+- **App Name (30 chars max):** शगुन - व्यवहार रजिस्टर खाता
 - **Short Description (80 chars max — 76 chars):**
   शादी, तिलक, भात व गृह प्रवेश में आया-गया व्यवहार और शगुन का ऑफ़लाइन रजिस्टर।
 - **Full Description:**
-  **व्यवहार रजिस्टर (Vyavhar Register)** भारतीय परिवारों के लिए शादी, तिलक, भात, मुंडन और गृह प्रवेश जैसे सामाजिक कार्यक्रमों में **आया (Received)** और **गया (Given)** शगुन व उपहारों का हिसाब रखने का सरल, तेज़ और 100% ऑफ़लाइन ऐप है।
+  **शगुन (Shagun)** भारतीय परिवारों के लिए शादी, तिलक, भात, मुंडन और गृह प्रवेश जैसे सामाजिक कार्यक्रमों में **आया (Received)** और **गया (Given)** शगुन व उपहारों का हिसाब रखने का सरल, तेज़ और 100% ऑफ़लाइन ऐप है।
 
   अब कागज़ की कॉपी या डायरी खोने की चिंता नहीं!
 
@@ -21,11 +21,11 @@
 ---
 
 ## Secondary Language: English (en-IN / en-US)
-- **App Name (30 chars max):** Vyavhar Register - Shagun Book
+- **App Name (30 chars max):** Shagun - Vyavhar Register
 - **Short Description (80 chars max — 77 chars):**
   Offline register for Indian wedding shagun, gifts received (आया) & given (गया).
 - **Full Description:**
-  **Vyavhar Register (व्यवहार रजिस्टर)** is a simple, elder-friendly, 100% offline register to record social-event gifts and shagun (आया & गया) for Indian weddings (Shaadi), Tilak, Bhaat, Mundan, and Grih Pravesh.
+  **Shagun (शगुन)** is a simple, elder-friendly, 100% offline register to record social-event gifts and shagun (आया & गया) for Indian weddings (Shaadi), Tilak, Bhaat, Mundan, and Grih Pravesh.
 
   **Key Features:**
   • **Event-wise Registers:** Create separate registers for Shaadi, Tilak, Bhaat, Mundan, Grih Pravesh, and other family functions.

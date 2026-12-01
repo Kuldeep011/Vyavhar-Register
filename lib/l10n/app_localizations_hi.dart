@@ -10,7 +10,7 @@ class AppLocalizationsHi extends AppLocalizations {
   AppLocalizationsHi([String locale = 'hi']) : super(locale);
 
   @override
-  String get appTitle => 'व्यवहार रजिस्टर';
+  String get appTitle => 'शगुन';
 
   @override
   String get appSubtitle => 'शादी, तिलक व सामाजिक व्यवहार का हिसाब';
@@ -281,7 +281,7 @@ class AppLocalizationsHi extends AppLocalizations {
   String get appLockSubtitle => 'ऐप खोलते समय सुरक्षा जांच';
 
   @override
-  String get unlockTitle => 'व्यवहार रजिस्टर लॉक है';
+  String get unlockTitle => 'शगुन लॉक है';
 
   @override
   String get unlockButton => 'अनलॉक करें';

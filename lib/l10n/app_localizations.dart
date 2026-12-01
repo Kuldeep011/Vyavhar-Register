@@ -101,7 +101,7 @@ abstract class AppLocalizations {
   /// No description provided for @appTitle.
   ///
   /// In hi, this message translates to:
-  /// **'व्यवहार रजिस्टर'**
+  /// **'शगुन'**
   String get appTitle;
 
   /// No description provided for @appSubtitle.
@@ -629,7 +629,7 @@ abstract class AppLocalizations {
   /// No description provided for @unlockTitle.
   ///
   /// In hi, this message translates to:
-  /// **'व्यवहार रजिस्टर लॉक है'**
+  /// **'शगुन लॉक है'**
   String get unlockTitle;
 
   /// No description provided for @unlockButton.

@@ -1,6 +1,6 @@
 {
   "@@locale": "en",
-  "appTitle": "Vyavhar Register",
+  "appTitle": "Shagun",
   "appSubtitle": "Social Event Gift & Shagun Ledger",
   "eventsTab": "Events",
   "lookupTab": "Lookup",
@@ -93,7 +93,7 @@
   "english": "English",
   "appLockLabel": "App Lock (PIN / Biometric)",
   "appLockSubtitle": "Require authentication when opening app",
-  "unlockTitle": "Vyavhar Register is Locked",
+  "unlockTitle": "Shagun is Locked",
   "unlockButton": "Unlock",
   "biometricNotAvailable": "Biometric / device PIN lock is not set up on this phone",
   "backupRestoreTitle": "Backup & Restore",

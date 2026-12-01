@@ -2,8 +2,8 @@
 class AppConstants {
   AppConstants._();
 
-  static const String appNameEn = 'Vyavhar Register';
-  static const String appNameHi = 'व्यवहार रजिस्टर';
+  static const String appNameEn = 'Shagun';
+  static const String appNameHi = 'शगुन';
   static const String databaseFileName = 'vyavhar_register.sqlite';
 
   // Free tier limit

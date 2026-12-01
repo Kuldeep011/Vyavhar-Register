@@ -32,7 +32,7 @@ void main() {
     );
     await tester.pumpAndSettle();
 
-    expect(find.text('व्यवहार रजिस्टर'), findsOneWidget);
+    expect(find.text('शगुन'), findsOneWidget);
     expect(find.text('नया कार्यक्रम'), findsOneWidget);
   });
 

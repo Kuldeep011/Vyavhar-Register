@@ -10,7 +10,7 @@ class AppLocalizationsEn extends AppLocalizations {
   AppLocalizationsEn([String locale = 'en']) : super(locale);
 
   @override
-  String get appTitle => 'Vyavhar Register';
+  String get appTitle => 'Shagun';
 
   @override
   String get appSubtitle => 'Social Event Gift & Shagun Ledger';
@@ -282,7 +282,7 @@ class AppLocalizationsEn extends AppLocalizations {
   String get appLockSubtitle => 'Require authentication when opening app';
 
   @override
-  String get unlockTitle => 'Vyavhar Register is Locked';
+  String get unlockTitle => 'Shagun is Locked';
 
   @override
   String get unlockButton => 'Unlock';

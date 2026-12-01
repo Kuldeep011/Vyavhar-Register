@@ -1,4 +1,4 @@
-# व्यवहार रजिस्टर (Vyavhar Register)
+# शगुन (Shagun) — Vyavhar Register
 
 An offline-first, Hindi-first Android app for Indian families to record social-event gifts and shagun (**आया** / Received and **गया** / Given) across Shaadi, Tilak, Bhaat, Mundan, and Grih Pravesh.
 

@@ -1,6 +1,6 @@
 {
   "@@locale": "hi",
-  "appTitle": "व्यवहार रजिस्टर",
+  "appTitle": "शगुन",
   "appSubtitle": "शादी, तिलक व सामाजिक व्यवहार का हिसाब",
   "eventsTab": "कार्यक्रम",
   "lookupTab": "हिसाब खोजें",
@@ -93,7 +93,7 @@
   "english": "English",
   "appLockLabel": "ऐप लॉक (पिन / फिंगरप्रिंट)",
   "appLockSubtitle": "ऐप खोलते समय सुरक्षा जांच",
-  "unlockTitle": "व्यवहार रजिस्टर लॉक है",
+  "unlockTitle": "शगुन लॉक है",
   "unlockButton": "अनलॉक करें",
   "biometricNotAvailable": "इस फोन में बायोमेट्रिक/पिन लॉक उपलब्ध नहीं है",
   "backupRestoreTitle": "बैकअप और रीस्टोर",

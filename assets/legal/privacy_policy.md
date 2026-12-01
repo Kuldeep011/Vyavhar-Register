@@ -1,8 +1,8 @@
-# Privacy Policy — Vyavhar Register (व्यवहार रजिस्टर)
+# Privacy Policy — Shagun (शगुन)
 
 **Effective Date:** December 1, 2026
 
-Vyavhar Register ("we", "our", or "the app") is an offline-first social event gift and shagun ledger built to help users record received ("आया") and given ("गया") gifts on their own device.
+Shagun ("we", "our", or "the app") is an offline-first social event gift and shagun ledger built to help users record received ("आया") and given ("गया") gifts on their own device.
 
 ## 1. Your Register Data Stays on Your Device
 - All events, person names, villages, relations, cash amounts, item descriptions, and notes you enter are stored **locally on your device** in an SQLite database.
@@ -28,7 +28,7 @@ Vyavhar Register ("we", "our", or "the app") is an offline-first social event gi
 - We do **not** request Contacts, SMS, Location, Call Log, Camera, or broad Storage permissions.
 
 ## 6. Children's Privacy
-Vyavhar Register is intended for general adult/family household use and is **not** directed to children under 13.
+Shagun is intended for general adult/family household use and is **not** directed to children under 13.
 
 ## 7. Data Deletion
 Since all data is stored locally on your device, you can delete individual entries/events inside the app or delete all app data anytime by clearing app storage in Android Settings or uninstalling the app.
